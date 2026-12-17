@@ -1342,7 +1342,7 @@ export default function App() {
               <div className="contact-email">shaheenshanu246@gmail.com</div>
               <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap", marginTop: "1.8rem" }}>
                 <a
-  href="/cv1.pdf"
+  href="/Shaheen_Chittangadan _Data_Analyst_Resume.pdf"
   download
   className="btn btn-primary"
 >
